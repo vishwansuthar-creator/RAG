@@ -2,9 +2,9 @@ from langchain_openai import ChatOpenAI, OpenAIEmbeddings
 from pymongo import MongoClient
 from langchain_mongodb import MongoDBAtlasVectorSearch
 
-client =  MongoClient("mongodb+srv://vaidehi26:vaidehi2611@cluster-1.gduafj5.mongodb.net/?appName=Cluster0")
+client =  MongoClient("")
 
-api_key = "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"
+api_key = ""
 
 db = client["LDRPag"]
 collection = db["textDoc"]
